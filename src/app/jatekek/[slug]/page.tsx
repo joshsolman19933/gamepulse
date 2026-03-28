@@ -1,6 +1,5 @@
 import { notFound } from 'next/navigation';
 import ScoreRing from '@/components/score/ScoreRing';
-import Link from 'next/link';
 
 export async function generateStaticParams() {
   return [];
