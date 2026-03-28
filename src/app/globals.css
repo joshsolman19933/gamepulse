@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:      #090910;
+  --s1:      #111119;
+  --s2:      #18181f;
+  --s3:      #1e1e2a;
+  --brd:     #22222e;
+  --brd2:    #2a2a3e;
+  --green:   #00ff88;
+  --orange:  #ff6b35;
+  --purple:  #a855f7;
+  --cyan:    #06d6f5;
+  --red:     #ff3366;
+  --yellow:  #f59e0b;
+  --indigo:  #6366f1;
+  --hot:     #ff3b5c;
+  --txt:     #e8e8f0;
+  --txt2:    #888899;
+  --muted:   #525270;
+  --max-content: 1280px;
+  --max-article: 720px;
+  --max-prose:   640px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--txt);
+  font-family: var(--font-dm-sans), sans-serif;
+}
+
+@keyframes fadeUp { from{opacity:0;transform:translateY(16px)} to{opacity:1;transform:translateY(0)} }
+@keyframes pulse  { 0%,100%{opacity:1} 50%{opacity:.4} }
+.fu  { animation: fadeUp .5s ease both; }
+.fu1 { animation: fadeUp .5s .08s ease both; }
+.fu2 { animation: fadeUp .5s .16s ease both; }
+.fu3 { animation: fadeUp .5s .24s ease both; }
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
